@@ -1,0 +1,200 @@
+{
+  "main": {
+    "id": "e7a414d173fff005",
+    "type": "split",
+    "children": [
+      {
+        "id": "a406541f4cf5bee2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "517e2378fd97ed6e",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "6b1f8271989bcdc3",
+    "type": "split",
+    "children": [
+      {
+        "id": "a0d1ab626e5a41f1",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1a47fb1d3dfe8b0b",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "03e32942537c394d",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "bf0fce98f0f7f140",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 238.68359375
+  },
+  "right": {
+    "id": "e876091a70733055",
+    "type": "split",
+    "children": [
+      {
+        "id": "0011833c192c0009",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "4b1e1b30772f26d9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "08_Reference/Decision_Template.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "d0b48eb00bd5b24b",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "74b6193e20a67a54",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "random-note:Open random note": false,
+      "workspaces:Manage workspace layouts": false,
+      "publish:Publish changes...": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "517e2378fd97ed6e",
+  "lastOpenFiles": [
+    "05_Personal_Life/Exit_and_Transition.md",
+    "04_Career_Timeline/2018_CEO_Transition.md",
+    "04_Career_Timeline/2015_Partnership_Model.md",
+    "04_Career_Timeline/2008_RE_Decision.md",
+    "04_Career_Timeline/2008_Global_Crisis.md",
+    "04_Career_Timeline/2006_Health_Scare.md",
+    "08_Reference/Trust_Deed.md",
+    "08_Reference/Tax_Calendar.md",
+    "08_Reference/Supplier_Agreement_Template.md",
+    "08_Reference/Supplement_Stack.md",
+    "08_Reference/RE_Analysis_Template.md",
+    "08_Reference/Mistake_Template.md",
+    "08_Reference/Mentor_Questions.md",
+    "08_Reference/Health_Protocol.md",
+    "08_Reference/Financial_Ratio_Cheat_Sheet.md",
+    "08_Reference/Family_Constitution.md",
+    "08_Reference/Entity_Structure_Chart.md",
+    "08_Reference/Contact_Info.md",
+    "08_Reference/Book_Summaries/The_Psychology_of_Money.md",
+    "08_Reference/Book_Summaries",
+    "08_Reference/Annual_Impact_Reports.md",
+    "04_Career_Timeline/2005_Manufacturing_Option.md",
+    "04_Career_Timeline/2003_ERP_Disaster.md",
+    "04_Career_Timeline/2000_Professional_COO.md",
+    "04_Career_Timeline/2000_Divisional_Structure.md",
+    "04_Career_Timeline/1998_Buyout_Refusal.md",
+    "04_Career_Timeline/1995_Export_Option.md",
+    "02_Business_Frameworks/Cash_Flow_Mastery.md:1-50;02_Business_Frameworks/Scaling_Principles.md:1-50;02_Business_Frameworks/Supplier_Relationships.md:1-50;02_Business_Frameworks/Quality_Control.md:1-45;06_Practical_Skills/Reading_Financial_Statements.md:1-40;06_Practical_Skills/Hiring_and_Firing.md:1-40;06_Practical_Skills/Negotiation.md:1-40;06_Practical_Skills/Tax_Optimization.md:1-40;02_Business_Frameworks/Sales_Psychology.md:1-40;02_Business_Frameworks/Inventory_Management.md:1-40;02_Business_Frameworks/Retail_Fundamentals.md:1-40;06_Practical_Skills/Property_and_Real_Estate.md:1-40;06_Practical_Skills/Reading_Financial_Statements.md:41-80;02_Business_Frameworks/Cash_Flow_Mastery.md:51-90;02_Business_Frameworks/Scaling_Principles.md:51-90;02_Business_Frameworks/Supplier_Relationships.md:51-90;02_Business_Frameworks/Quality_Control.md:46-80;02_Business_Frameworks/Sales_Psychology.md:41-80;02_Business_Frameworks/Inventory_Management.md:41-80;02_Business_Frameworks/Retail_Fundamentals.md:41-80;06_Practical_Skills/Negotiation.md:41-80;06_Practical_Skills/Hiring_and_Firing.md:41-80;06_Practical_Skills/Tax_Optimization.md:41-80;06_Practical_Skills/Property_and_Real_Estate.md:41-80;02_Business_Frameworks",
+    "02_Business_Frameworks/Cash_Flow_Mastery.md:1-50;02_Business_Frameworks/Scaling_Principles.md:1-50;02_Business_Frameworks/Supplier_Relationships.md:1-50;02_Business_Frameworks/Quality_Control.md:1-45;06_Practical_Skills/Reading_Financial_Statements.md:1-40;06_Practical_Skills/Hiring_and_Firing.md:1-40;06_Practical_Skills/Negotiation.md:1-40;06_Practical_Skills/Tax_Optimization.md:1-40;02_Business_Frameworks/Sales_Psychology.md:1-40;02_Business_Frameworks/Inventory_Management.md:1-40;02_Business_Frameworks/Retail_Fundamentals.md:1-40;06_Practical_Skills/Property_and_Real_Estate.md:1-40;06_Practical_Skills/Reading_Financial_Statements.md:41-80;02_Business_Frameworks/Cash_Flow_Mastery.md:51-90;02_Business_Frameworks/Scaling_Principles.md:51-90;02_Business_Frameworks/Supplier_Relationships.md:51-90;02_Business_Frameworks/Quality_Control.md:46-80;02_Business_Frameworks/Sales_Psychology.md:41-80;02_Business_Frameworks/Inventory_Management.md:41-80;02_Business_Frameworks/Retail_Fundamentals.md:41-80;06_Practical_Skills/Negotiation.md:41-80;06_Practical_Skills/Hiring_and_Firing.md:41-80;06_Practical_Skills/Tax_Optimization.md:41-80;06_Practical_Skills",
+    "02_Business_Frameworks/Cash_Flow_Mastery.md:1-50;02_Business_Frameworks/Scaling_Principles.md:1-50;02_Business_Frameworks/Supplier_Relationships.md:1-50;02_Business_Frameworks/Quality_Control.md:1-45;06_Practical_Skills/Reading_Financial_Statements.md:1-40;06_Practical_Skills/Hiring_and_Firing.md:1-40;06_Practical_Skills/Negotiation.md:1-40;06_Practical_Skills/Tax_Optimization.md:1-40;02_Business_Frameworks/Sales_Psychology.md:1-40;02_Business_Frameworks/Inventory_Management.md:1-40;02_Business_Frameworks/Retail_Fundamentals.md:1-40;06_Practical_Skills/Property_and_Real_Estate.md:1-40;06_Practical_Skills/Reading_Financial_Statements.md:41-80;02_Business_Frameworks/Cash_Flow_Mastery.md:51-90;02_Business_Frameworks/Scaling_Principles.md:51-90;02_Business_Frameworks/Supplier_Relationships.md:51-90;02_Business_Frameworks/Quality_Control.md:46-80;02_Business_Frameworks/Sales_Psychology.md:41-80;02_Business_Frameworks/Inventory_Management.md:41-80;02_Business_Frameworks/Retail_Fundamentals.md:41-80;06_Practical_Skills/Negotiation.md:41-80;06_Practical_Skills/Hiring_and_Firing.md:41-80;06_Practical_Skills",
+    "02_Business_Frameworks/Cash_Flow_Mastery.md:1-50;02_Business_Frameworks/Scaling_Principles.md:1-50;02_Business_Frameworks/Supplier_Relationships.md:1-50;02_Business_Frameworks/Quality_Control.md:1-45;06_Practical_Skills/Reading_Financial_Statements.md:1-40;06_Practical_Skills/Hiring_and_Firing.md:1-40;06_Practical_Skills/Negotiation.md:1-40;06_Practical_Skills/Tax_Optimization.md:1-40;02_Business_Frameworks/Sales_Psychology.md:1-40;02_Business_Frameworks/Inventory_Management.md:1-40;02_Business_Frameworks/Retail_Fundamentals.md:1-40;06_Practical_Skills/Property_and_Real_Estate.md:1-40;06_Practical_Skills/Reading_Financial_Statements.md:41-80;02_Business_Frameworks/Cash_Flow_Mastery.md:51-90;02_Business_Frameworks/Scaling_Principles.md:51-90;02_Business_Frameworks/Supplier_Relationships.md:51-90;02_Business_Frameworks/Quality_Control.md:46-80;02_Business_Frameworks/Sales_Psychology.md:41-80;02_Business_Frameworks/Inventory_Management.md:41-80;02_Business_Frameworks/Retail_Fundamentals.md:41-80;06_Practical_Skills/Negotiation.md:41-80;06_Practical_Skills",
+    "02_Business_Frameworks/Cash_Flow_Mastery.md:1-50;02_Business_Frameworks/Scaling_Principles.md:1-50;02_Business_Frameworks/Supplier_Relationships.md:1-50;02_Business_Frameworks/Quality_Control.md:1-45;06_Practical_Skills/Reading_Financial_Statements.md:1-40;06_Practical_Skills/Hiring_and_Firing.md:1-40;06_Practical_Skills/Negotiation.md:1-40;06_Practical_Skills/Tax_Optimization.md:1-40;02_Business_Frameworks/Sales_Psychology.md:1-40;02_Business_Frameworks/Inventory_Management.md:1-40;02_Business_Frameworks/Retail_Fundamentals.md:1-40;06_Practical_Skills/Property_and_Real_Estate.md:1-40;06_Practical_Skills/Reading_Financial_Statements.md:41-80;02_Business_Frameworks/Cash_Flow_Mastery.md:51-90;02_Business_Frameworks/Scaling_Principles.md:51-90;02_Business_Frameworks/Supplier_Relationships.md:51-90;02_Business_Frameworks/Quality_Control.md:46-80;02_Business_Frameworks/Sales_Psychology.md:41-80;02_Business_Frameworks/Inventory_Management.md:41-80;02_Business_Frameworks/Retail_Fundamentals.md:41-80;06_Practical_Skills",
+    "02_Business_Frameworks/Cash_Flow_Mastery.md:1-50;02_Business_Frameworks/Scaling_Principles.md:1-50;02_Business_Frameworks/Supplier_Relationships.md:1-50;02_Business_Frameworks/Quality_Control.md:1-45;06_Practical_Skills/Reading_Financial_Statements.md:1-40;06_Practical_Skills/Hiring_and_Firing.md:1-40;06_Practical_Skills/Negotiation.md:1-40;06_Practical_Skills/Tax_Optimization.md:1-40;02_Business_Frameworks/Sales_Psychology.md:1-40;02_Business_Frameworks/Inventory_Management.md:1-40;02_Business_Frameworks/Retail_Fundamentals.md:1-40;06_Practical_Skills/Property_and_Real_Estate.md:1-40;06_Practical_Skills/Reading_Financial_Statements.md:41-80;02_Business_Frameworks/Cash_Flow_Mastery.md:51-90;02_Business_Frameworks/Scaling_Principles.md:51-90;02_Business_Frameworks/Supplier_Relationships.md:51-90;02_Business_Frameworks/Quality_Control.md:46-80;02_Business_Frameworks/Sales_Psychology.md:41-80;02_Business_Frameworks/Inventory_Management.md:41-80;02_Business_Frameworks",
+    "02_Business_Frameworks/Cash_Flow_Mastery.md:1-50;02_Business_Frameworks/Scaling_Principles.md:1-50;02_Business_Frameworks/Supplier_Relationships.md:1-50;02_Business_Frameworks/Quality_Control.md:1-45;06_Practical_Skills/Reading_Financial_Statements.md:1-40;06_Practical_Skills/Hiring_and_Firing.md:1-40;06_Practical_Skills/Negotiation.md:1-40;06_Practical_Skills/Tax_Optimization.md:1-40;02_Business_Frameworks/Sales_Psychology.md:1-40;02_Business_Frameworks/Inventory_Management.md:1-40;02_Business_Frameworks/Retail_Fundamentals.md:1-40;06_Practical_Skills/Property_and_Real_Estate.md:1-40;06_Practical_Skills/Reading_Financial_Statements.md:41-80;02_Business_Frameworks/Cash_Flow_Mastery.md:51-90;02_Business_Frameworks/Scaling_Principles.md:51-90;02_Business_Frameworks/Supplier_Relationships.md:51-90;02_Business_Frameworks/Quality_Control.md:46-80;02_Business_Frameworks/Sales_Psychology.md:41-80;02_Business_Frameworks",
+    "02_Business_Frameworks/Cash_Flow_Mastery.md:1-50;02_Business_Frameworks/Scaling_Principles.md:1-50;02_Business_Frameworks/Supplier_Relationships.md:1-50;02_Business_Frameworks/Quality_Control.md:1-45;06_Practical_Skills/Reading_Financial_Statements.md:1-40;06_Practical_Skills/Hiring_and_Firing.md:1-40;06_Practical_Skills/Negotiation.md:1-40;06_Practical_Skills/Tax_Optimization.md:1-40;02_Business_Frameworks/Sales_Psychology.md:1-40;02_Business_Frameworks/Inventory_Management.md:1-40;02_Business_Frameworks/Retail_Fundamentals.md:1-40;06_Practical_Skills/Property_and_Real_Estate.md:1-40;06_Practical_Skills/Reading_Financial_Statements.md:41-80;02_Business_Frameworks/Cash_Flow_Mastery.md:51-90;02_Business_Frameworks/Scaling_Principles.md:51-90;02_Business_Frameworks/Supplier_Relationships.md:51-90;02_Business_Frameworks/Quality_Control.md:46-80;02_Business_Frameworks",
+    "02_Business_Frameworks/Cash_Flow_Mastery.md:1-50;02_Business_Frameworks/Scaling_Principles.md:1-50;02_Business_Frameworks/Supplier_Relationships.md:1-50;02_Business_Frameworks/Quality_Control.md:1-45;06_Practical_Skills/Reading_Financial_Statements.md:1-40;06_Practical_Skills/Hiring_and_Firing.md:1-40;06_Practical_Skills/Negotiation.md:1-40;06_Practical_Skills/Tax_Optimization.md:1-40;02_Business_Frameworks/Sales_Psychology.md:1-40;02_Business_Frameworks/Inventory_Management.md:1-40;02_Business_Frameworks/Retail_Fundamentals.md:1-40;06_Practical_Skills/Property_and_Real_Estate.md:1-40;06_Practical_Skills/Reading_Financial_Statements.md:41-80;02_Business_Frameworks/Cash_Flow_Mastery.md:51-90;02_Business_Frameworks/Scaling_Principles.md:51-90;02_Business_Frameworks/Supplier_Relationships.md:51-90;02_Business_Frameworks",
+    "Untitled.canvas"
+  ]
+}

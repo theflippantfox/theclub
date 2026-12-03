@@ -1,0 +1,9 @@
+{
+  "theme": "moonstone",
+  "cssTheme": "Baseline",
+  "baseFontSize": 16,
+  "interfaceFontFamily": "Inter, system-ui, sans-serif",
+  "textFontFamily": "Inter, system-ui, sans-serif",
+  "monospaceFontFamily": "JetBrains Mono, monospace",
+  "showRibbon": true
+}
