@@ -40,7 +40,9 @@
 ├── Ownership_and_Leverage.md
 ├── Patience_and_Delayed_Gratification.md
 ├── Learning_from_Evidence.md
-└── Ethical_Boundaries.md
+├── Ethical_Boundaries.md
+└── Personal_Runway_and_Time_Horizon.md
+
 
 
 02_Business_Frameworks/     # Operating systems (battle-tested)
@@ -67,7 +69,13 @@
 ├── Leadership_Leverage.md
 ├── Execution_Rhythm.md
 ├── Data_Driven_Operations.md
-└── Crisis_Management_Playbook.md
+├── Crisis_Management_Playbook.md
+├── Industry_Selection.md
+├── Founder_Market_Fit.md
+├── Sales_and_Customer_Acquisition.md
+├── Product_and_Technology_Literacy.md
+└── Governance_and_Fraud_Prevention.md
+
 
 03_Mental_Models/           # Thinking tools
 ├── Decision_Frameworks.md
@@ -144,7 +152,10 @@
 ├── Time_and_Energy_Management.md
 ├── Personal_Knowledge_System.md
 ├── Data_Literacy.md
-└── Cybersecurity_Hygiene.md
+├── Cybersecurity_Hygiene.md
+├── Executive_Hiring_and_Leadership_Bench.md
+└── Investing_Concentrated_Wealth.md
+
 
 07_Decision_Logs/           # Evidence-based learning
 ├── Critical_Decisions.md
@@ -160,6 +171,8 @@
 ├── Supplement_Stack.md
 ├── Book_Summaries/
 │   └── The_Psychology_of_Money.md
+├── Founder_Case_Studies.md
+├── Equity_and_Dilution_Math.md
 ├── Mentor_Questions.md
 ├── Trust_Deed.md
 ├── Family_Constitution.md
@@ -172,6 +185,7 @@
 └── Tax_Calendar.md
 
 09_Inbox/                   # Unprocessed notes (process weekly)
+└── README.md               # Capture and processing workflow
 ```
 
 ---

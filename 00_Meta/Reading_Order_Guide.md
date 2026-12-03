@@ -98,7 +98,43 @@
 | 11 | [[01_Philosophy/Ethical_Boundaries]] + [[02_Business_Frameworks/Crisis_Management_Playbook]] | Define lines you will not cross before pressure arrives. |
 
 **Checkpoint:** Can the business create durable customer value, fund its next stage, and withstand an adverse scenario? If not, growth is not yet the priority.
-## Path 7: Role-Specific Curricula
+## Path 7: From Market Choice to Durable Ownership
+*Goal: Build entrepreneurial judgment across market selection, validation, funding, leadership, and risk—without treating any wealth outcome as guaranteed.*
+
+### Branch A: Choose a problem worth solving
+
+- [[02_Business_Frameworks/Industry_Selection]] — Compare market size, economics, access, and structural constraints.
+- [[02_Business_Frameworks/Founder_Market_Fit]] — Check your capabilities and access against the opportunity.
+- [[02_Business_Frameworks/Customer_Discovery]] → [[02_Business_Frameworks/Product_Market_Fit]] — Test real demand before scaling.
+
+### Branch B: Build a customer engine
+
+- [[02_Business_Frameworks/Sales_and_Customer_Acquisition]] — Make customer acquisition measurable and repeatable.
+- [[02_Business_Frameworks/Product_and_Technology_Literacy]] — Evaluate a product or technology against a real user problem.
+- [[02_Business_Frameworks/Unit_Economics]] — Check whether growth creates contribution and usable cash.
+
+### Branch C: Scale ownership and the organization
+
+- [[08_Reference/Equity_and_Dilution_Math]] — Understand financing and ownership tradeoffs.
+- [[06_Practical_Skills/Executive_Hiring_and_Leadership_Bench]] — Build leadership capacity and continuity.
+- [[02_Business_Frameworks/Governance_and_Fraud_Prevention]] — Protect cash, people, and decision quality.
+- [[02_Business_Frameworks/Capital_Allocation]] — Choose what to fund, delay, or stop.
+
+### Branch D: Protect wealth and personal capacity
+
+- [[06_Practical_Skills/Investing_Concentrated_Wealth]] — Understand concentration and liquidity risk.
+- [[01_Philosophy/Personal_Runway_and_Time_Horizon]] — Set personal milestones and boundaries.
+
+### Branch E: Learn from outcomes without copying them
+
+- [[08_Reference/Founder_Case_Studies]] — Analyze mechanisms, context, and survivorship bias.
+- [[07_Decision_Logs/Mistakes_Archive]] — Study failures and improve future decisions.
+
+**Choose the branch that matches your current constraint.** These are optional learning clusters, not a mandatory ladder; cross to another branch when a concrete decision or evidence calls for it.
+
+---
+
+## Path 8: Role-Specific Curricula
 
 ### For Founders/CEOs
 ```
@@ -132,7 +168,7 @@
 **Focus:** Execution, systems, people, learning from errors.
 ## 📅 Suggested Reading Cadence
 
-### The "One Note a Week" Plan (6 months to full vault)
+### The "One Note a Week" Plan (about 14 months to the core curriculum)
 | Week | Focus | Notes |
 |---|---|---|
 | 1-7 | **Foundation** | Path 1 (7 notes) |
@@ -142,7 +178,8 @@
 | 27-31 | **Personal Wisdom** | Path 4 (6 notes) |
 | 32-36 | **Mental Models** | Path 5 (6 notes) |
 | 37-47 | **Build Durably** | Path 6 (customer value, economics, capital, leadership, controls) |
-| 48+ | **Deep Dives** | Path 7, remaining skills, reference notes, and decision logs by domain |
+| 48-60 | **Founder’s Growth Stack** | Path 7 (market choice, validation, ownership, team, governance, risk) |
+| 61+ | **Deep Dives** | Path 8, remaining skills, reference notes, and decision logs by domain |
 
 ### The "Weekend Intensive" Plan (3 weekends)
 | Weekend | Saturday (3 hrs) | Sunday (2 hrs) |
@@ -176,7 +213,7 @@
 
 ```
 QUARTERLY (First Sunday of Jan/Apr/Jul/Oct):
-1. Check [[09_Inbox]] for new/updated notes
+1. Process [[09_Inbox/README]] for new captures
 2. Review [[07_Decision_Logs/Mistakes_Archive]] for new entries
 3. Update [[00_Meta/Tag_Index]] if new tags emerged
 4. Refresh [[Master_MOC]] cross-links if structure changed
