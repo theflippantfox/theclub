@@ -5,7 +5,7 @@
 
 ## Available information
 
-The vault README identifies its author as **R. K. Agarwal (retired)** and directs readers here for contact information. It does not provide an email address, phone number, postal address, or other contact channel. No contact details are supplied here because they cannot be verified from the vault.
+The vault's [[00_Meta/Master_MOC]] lists **rajan.agarwal@legacyvault.in** and says it is checked weekly. Verify that this contact route remains current before relying on it; this note does not establish consent to redistribute it beyond the vault's intended audience.
 
 ## Maintaining a contact record
 

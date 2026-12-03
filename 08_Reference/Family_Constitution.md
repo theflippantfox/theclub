@@ -32,6 +32,6 @@ Review on a regular agreed cadence and after major family or business changes. T
 |---|---|---|---|
 | | | | |
 
-Related: [[05_Personal_Life/Family_and_Marriage]], [[05_Personal_Life/First_Principles_and_Values]], [[08_Reference/Entity_Structure_Chart]].
+Related: [[05_Personal_Life/Family_and_Marriage]], [[01_Philosophy/First_Principles_and_Values]], [[08_Reference/Entity_Structure_Chart]].
 
 Tags: #reference #template #family #governance #succession

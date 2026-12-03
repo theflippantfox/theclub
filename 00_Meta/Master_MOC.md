@@ -27,7 +27,6 @@
 ├── Master_MOC.md           # ← YOU ARE HERE
 ├── Reading_Order_Guide.md  # Structured learning paths
 ├── Tag_Index.md            # Tag taxonomy + search guide
-├── Templates/              # Daily note, Decision log, etc.
 └── Templates/              # Reusable note templates
 
 01_Philosophy/              # Core beliefs & values
@@ -129,7 +128,6 @@
 ├── Health_as_Capacity.md
 ├── Giving_and_Social_Impact.md
 ├── Personal_Operating_System.md
-├── Personal_Operating_System.md
 ├── Defining_Success.md
 └── Exit_and_Transition.md
 
@@ -156,12 +154,12 @@
 08_Reference/               # Templates, formulas, contacts
 ├── Decision_Template.md
 ├── Interview_Scorecard.md
-├── Interview_Scorecard_Template.md
 ├── PIP_Template.md
 ├── Supplier_Agreement_Template.md
 ├── Health_Protocol.md
 ├── Supplement_Stack.md
 ├── Book_Summaries/
+│   └── The_Psychology_of_Money.md
 ├── Mentor_Questions.md
 ├── Trust_Deed.md
 ├── Family_Constitution.md
