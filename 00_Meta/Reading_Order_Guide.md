@@ -1,16 +1,10 @@
 # Reading Order Guide
 *Structured paths through the vault. Choose your adventure.*
-
----
-
 ## 🎯 Before You Start: The Meta-Principle
 
 > **This vault is a reference library, not a novel. Don't read linearly. Follow your questions.**
 
 **But if you want structure, here are proven paths:**
-
----
-
 ## Path 1: The Foundation (Start Here If New)
 *Time: 3-4 hours | Goal: Core operating philosophy*
 
@@ -25,9 +19,6 @@
 | 7 | [[03_Mental_Models/Margin_of_Safety]] | Downside protection in everything. | 25 min |
 
 **Checkpoint:** Can you explain your top 3 principles to a 12-year-old?
-
----
-
 ## Path 2: Business Operating System (For Operators)
 *Time: 6-8 hours | Goal: Runnable playbooks*
 
@@ -67,9 +58,6 @@
 | 5 | [[04_Career_Timeline/2020_COVID_Pivot]] | Exit | Optionality payoff. Values-guided speed. |
 
 **Gap years (1993-2007, 2010-2019):** Referenced in frameworks. Deep-dive only if specific interest.
-
----
-
 ## Path 4: Personal Wisdom (Life Beyond Business)
 *Time: 3-4 hours | Goal: Integrated life philosophy*
 
@@ -81,9 +69,6 @@
 | 4 | [[05_Personal_Life/Mentors_and_Teachers]] | Gratitude | 5 formative. How to earn mentors. Pay forward. |
 | 5 | [[05_Personal_Life/Philanthropy]] | Impact | Trust structure. 3 focus areas. Spend-down. |
 | 6 | [[07_Decision_Logs/Lucky_Breaks]] | Humility | 35% luck attribution. Surface area maximization. |
-
----
-
 ## Path 5: Mental Models Deep-Dive (Thinking Toolkit)
 *Time: 3-4 hours | Goal: Portable thinking tools*
 
@@ -95,9 +80,6 @@
 | 4 | [[03_Mental_Models/Margin_of_Safety]] | Downside buffer | Investing, capex, hiring, personal |
 | 5 | [[03_Mental_Models/Optionality]] | Asymmetric bets | Uncertainty, innovation, career moves |
 | 6 | [[03_Mental_Models/Skin_in_the_Game]] | Alignment filter | Partnerships, hiring, advisors, family |
-
----
-
 ## Path 6: From Useful Problem to Durable Company
 *Goal: Build a valuable business without confusing valuation with value or ambition with certainty.*
 
@@ -116,9 +98,6 @@
 | 11 | [[01_Philosophy/Ethical_Boundaries]] + [[02_Business_Frameworks/Crisis_Management_Playbook]] | Define lines you will not cross before pressure arrives. |
 
 **Checkpoint:** Can the business create durable customer value, fund its next stage, and withstand an adverse scenario? If not, growth is not yet the priority.
-
----
-
 ## Path 7: Role-Specific Curricula
 
 ### For Founders/CEOs
@@ -127,7 +106,6 @@
 4. [[04_Career_Timeline/2018_CEO_Transition]] → 5. [[07_Decision_Logs/Critical_Decisions]]
 ```
 **Focus:** Cash flow, delegation, succession, culture.
-
 ### For Investors/Capital Allocators
 ```
 1. Path 1 (Foundation) → 2. [[01_Philosophy/Money_Philosophy]] →
@@ -137,7 +115,6 @@
 6. [[07_Decision_Logs/Lucky_Breaks]]
 ```
 **Focus:** Risk, compounding, optionality, humility.
-
 ### For Successors/Next-Gen Leaders
 ```
 1. Path 1 (Foundation) → 2. [[03_Mental_Models/Skin_in_the_Game]] →
@@ -146,7 +123,6 @@
 6. [[04_Career_Timeline/2018_CEO_Transition]]
 ```
 **Focus:** Stewardship, values, governance, legacy.
-
 ### For Functional Leaders (Ops, Sales, Finance, HR)
 ```
 1. Path 1 (Foundation) → 2. Path 2A (Core Loop) → 3. Relevant Path 2B/C module →
@@ -154,9 +130,6 @@
 6. [[07_Decision_Logs/Mistakes_Archive]] (filter by your domain)
 ```
 **Focus:** Execution, systems, people, learning from errors.
-
----
-
 ## 📅 Suggested Reading Cadence
 
 ### The "One Note a Week" Plan (6 months to full vault)
@@ -177,9 +150,6 @@
 | **1** | Path 1 (Foundation) | Path 3 (Story) |
 | **2** | Path 2A+B (Business Core) | Path 4 (Personal) |
 | **3** | Path 2C + Critical Decisions | Path 5 (Mental Models) |
-
----
-
 ## 🎯 How to Know You've "Got It"
 
 ### Foundation Mastery Checklist
@@ -202,9 +172,6 @@
 - [ ] Philanthropy focus areas defined. First grant made.
 - [ ] Mentor relationship active (giving + receiving).
 - [ ] Anti-fragile habits: Sleep, Movement, Nutrition, Connection.
-
----
-
 ## 🔄 The Vault is Living (How to Stay Current)
 
 ```
@@ -223,8 +190,6 @@ ANNUALLY (Birthday week):
 5. Review [[05_Personal_Life/Philanthropy]] impact metrics
 6. Write "Letter to self" for vault (like 1991, 2008, 2020)
 ```
-
----
 
 ## ❓ FAQ
 
